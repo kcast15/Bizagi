@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="BizagiAutomationSuite" parallel="false">
+    <test name="BizagiTestExecution">
+        <classes>
+            <class name="tests.HU01Test"/>
+        </classes>
+    </test>
+</suite>

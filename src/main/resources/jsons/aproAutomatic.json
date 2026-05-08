@@ -1,0 +1,79 @@
+{
+  "startParameters": [
+    {
+      "xpath": "M_Servicios.kmServiciosAdicionales.kmIdentificarExcepciones.xRS_Excepciones",
+      "type": "Collection",
+      "rows": [
+        {
+          "columns": [
+            {
+              "xpath": "iDiasPlazoRati",
+              "type": "int",
+              "value": 20
+            },
+            {
+              "xpath": "iDiasPlazoRegula",
+              "type": "int",
+              "value": 30
+            },
+            {
+              "xpath": "sDescripcionExcepcion",
+              "type": "string",
+              "value": "Excepción de prueba"
+            },
+            {
+              "xpath": "sRatificacion",
+              "type": "string",
+              "value": "N"
+            },
+            {
+              "xpath": "sRequiereRegula",
+              "type": "string",
+              "value": "N"
+            },
+            {
+              "xpath": "kpTipoParticipante.sCodigo",
+              "type": "string",
+              "value": "001"
+            },
+            {
+              "xpath": "kpCodigoExcepcion.sCodigo",
+              "type": "string",
+              "value": "1"
+            },
+            {
+              "xpath": "kpTipoGestionExc.sCodigo",
+              "type": "string",
+              "value": "001"
+            },
+            {
+              "xpath": "xEntesAprobadores",
+              "type": "Collection",
+              "rows": [
+                {
+                  "columns": [
+                    {
+                      "xpath": "sAprobadorExcepcion",
+                      "type": "string",
+                      "value": "BdB_CoordinadorCredito"
+                    },
+                    {
+                      "xpath": "sIndicadorAutoEmail",
+                      "type": "string",
+                      "value": "N"
+                    },
+                    {
+                      "xpath": "iNivelAprobacion",
+                      "type": "int",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
